@@ -9,3 +9,4 @@ data
 wallbash.lua
 lazy-lock.json
 colorscheme.lua
+lua/plugins/theme.lua
